@@ -10,7 +10,7 @@ Python scripts for vapor–liquid equilibrium (VLE) modeling using the NRTL equa
 ## How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/utkarshyadavv/NRTL-Thermodynamics.git
+   git clone https://github.com/uttkarshyadavv/NRTL-Thermodynamics.git
 Requirements:
 Python 3.10+
 NumPy
